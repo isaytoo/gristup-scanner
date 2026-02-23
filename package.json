@@ -1,0 +1,42 @@
+{
+  "name": "@gristup/security-scanner",
+  "version": "1.0.0",
+  "description": "Security scanner for Grist custom widgets - Detects potential security threats in widget code",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "prepublishOnly": "npm run build",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "grist",
+    "security",
+    "scanner",
+    "widget",
+    "audit",
+    "xss",
+    "vulnerability"
+  ],
+  "author": "GristUp <admin@gristup.fr>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/isaytoo/gristup-scanner.git"
+  },
+  "homepage": "https://www.gristup.fr/scan",
+  "bugs": {
+    "url": "https://github.com/isaytoo/gristup-scanner/issues"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
